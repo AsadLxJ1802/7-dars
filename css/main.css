@@ -1,0 +1,77 @@
+body{
+    background-color: #c7c7c7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+}
+
+.scrol-box{
+    width: 30%;
+    height: 100%;
+    padding: 20px;
+    background: #0D0D0D; 
+    overflow-y: auto;   
+    
+    
+}
+.scrol-box::-webkit-scrollbar {
+    width: 10px;
+}
+.scrol-box::-webkit-scrollbar-track {
+    background: #0F0F0F;
+}
+  
+.scrol-box::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+    border-radius: 10px;
+}
+.scrol-box::-webkit-scrollbar-thumb:hover {
+    background: #3A3A3A;
+}
+
+
+.scrol-posts{
+    width: 35%;
+    height: 100%;
+    padding: 20px;
+    background: #151515;
+    overflow-y: auto;
+}
+.scrol-posts::-webkit-scrollbar {
+    width: 10px;
+}
+.scrol-posts::-webkit-scrollbar-track {
+    background: #0F0F0F;
+}
+  
+.scrol-posts::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+    border-radius: 10px;
+}
+.scrol-posts::-webkit-scrollbar-thumb:hover {
+    background: #3A3A3A;
+}
+
+.scrol-comment{
+    width: 35%;
+    height: 100%;
+    padding: 20px;
+    background: #111827;
+    overflow-y: auto;
+}
+
+.scrol-comment::-webkit-scrollbar {
+    width: 10px;
+}
+.scrol-comment::-webkit-scrollbar-track {
+    background: #0F0F0F;
+}
+  
+.scrol-comment::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+    border-radius: 10px;
+}
+.scrol-comment::-webkit-scrollbar-thumb:hover {
+    background: #3A3A3A;
+}
+
